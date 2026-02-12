@@ -1,0 +1,8 @@
+{
+  "name": "SignVoice ASL Interpreter",
+  "description": "Real-time American Sign Language to Speech interpreter using Gemini Live API. Perform signs in front of your camera and hear the translation instantly.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
